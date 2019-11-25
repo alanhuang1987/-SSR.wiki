@@ -5,6 +5,7 @@
 ![](https://github.com/alanhuang1987/ios/blob/master/an1.png?raw=true)  
 **2.1 影梭首页和删除默认配置**    
 打开影梭，你看到的首页是这个样子。它会默认一个配置，这个配置是没有用的，可以左滑或者右滑删除掉。  
+![](https://github.com/alanhuang1987/ios/blob/master/an2.png?raw=true)    
 **2.2 添加新配置**  
 点击右上角的加号，选择 “手动设置”。  
 **2.3 填写配置**  
