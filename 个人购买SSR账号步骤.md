@@ -42,22 +42,21 @@ Linode目前有以下几款套餐供选择，所示价格均为官方原价。�
 ![](https://github.com/alanhuang1987/-SSR/blob/master/ge5.png?raw=true)
 
 
-第二步：购买流程：
-1.主页登录注册的账号
-2登录后直接进入个人中心，前面是个人信息，往下拉，能看到账号的套餐信息，第一个是vps搭建服务器（最低月付10美刀/月）个人不是很建议买vps服务，性价比不高，这个不予搬瓦工的vps性价比高。
-再往下拉，是官方的提供的SSR账号（月付）这个官方提供的SSR账号性价比还是优于其他供应商。  
+**第二步：购买流程：**  
+1.主页登录注册的账号  
+2登录后直接进入个人中心，前面是个人信息，往下拉，能看到账号的套餐信息，第一个是vps搭建服务器（最低月付10美刀/月）个人不是很建议买vps服务，性价比不高，这个不予搬瓦工的vps性价比高。再往下拉，是官方的提供的SSR账号（月付）这个官方提供的SSR账号性价比还是优于其他供应商。  
 ![](https://github.com/alanhuang1987/-SSR/blob/master/ge6.png?raw=true)
 
 3选好标准套餐后点击Order New按钮进入下一步（$3.99缺货中）
 
-![](https://github.com/alanhuang1987/-SSR/blob/master/ge7.png?raw=true)
+![](https://github.com/alanhuang1987/-SSR/blob/master/ge7.png?raw=true)  
 3.以下是PayPal付款界面，付款过程中，美元会自动转换为人民币。
 
-![](https://github.com/alanhuang1987/-SSR/blob/master/ge8.png?raw=true)
+![](https://github.com/alanhuang1987/-SSR/blob/master/ge8.png?raw=true)  
 4.付款成功后，就可以看到ip账号,密码,端口,加密方式。
 
-![](https://github.com/alanhuang1987/-SSR/blob/master/ge9.png?raw=true)
+![](https://github.com/alanhuang1987/-SSR/blob/master/ge9.png?raw=true)  
 5.接下来就可以根据不同的设备（PC,安卓，ios）安装SSR客户端，输入相应的参数（ip,端口，密码），就可以开始科学冲浪了。
-![](https://github.com/alanhuang1987/-SSR/blob/master/ge11.png?raw=true)
+![](https://github.com/alanhuang1987/-SSR/blob/master/ge11.png?raw=true)  
 
 
