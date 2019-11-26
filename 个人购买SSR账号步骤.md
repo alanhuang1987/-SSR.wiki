@@ -56,7 +56,7 @@ Linode目前有以下几款套餐供选择，所示价格均为官方原价。�
 4.付款成功后，就可以看到ip账号,密码,端口,加密方式。
 
 ![](https://github.com/alanhuang1987/-SSR/blob/master/ge9.png?raw=true)  
-5.接下来就可以根据不同的设备（PC,安卓，ios）安装SSR客户端，输入相应的参数（ip,端口，密码），就可以开始科学冲浪了。
+5.接下来安装SSR客户端，输入相应的参数（ip,端口，密码），就可以开始科学冲浪了。
 ![](https://github.com/alanhuang1987/-SSR/blob/master/ge11.png?raw=true)  
 
 
