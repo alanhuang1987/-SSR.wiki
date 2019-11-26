@@ -1,0 +1,21 @@
+全球访问量TOP20网站
+1.http://google.com  搜索综合
+2.http://youtube.com  视频
+3.http://facebook.com  社交
+4.https://www.baidu.com  搜索
+5.https://wikipedia.org  知识
+6.http://twitter.com  社交
+7.http://instagram.com  社交
+8.http://yahoo.com  购物
+9.http://xvideos.com  18禁
+10.http://yandex.ru  其他
+11.http://pornhub.com  18禁
+12.http://xnxx.com  18禁
+13.https://outlook.live.com/owa  其他
+14.https://www.yahoo.co.jp  购物
+15.http://amazon.com  购物
+16.https://www.netflix.com/cn  视频
+17.https://www.naver.com    其他
+18.http://vk.com  其他
+19.http://whatsapp.com 通信
+20.http://google.com.br  知识
