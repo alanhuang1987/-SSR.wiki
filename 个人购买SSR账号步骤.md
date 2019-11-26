@@ -24,34 +24,41 @@ Linode目前有以下几款套餐供选择，所示价格均为官方原价。�
 高级套餐：适用于偏重度视频用户。
 
 
-第一步：注册流程：
-1.官方网站：https://www.linode.com  
-2.进入官网界面，如下图所示。右上角 login注册
+第一步：注册流程：  
+官方网站：https://www.linode.com  
 
+1.进入官网界面，如下图所示。右上角 login注册
 
-3输入邮箱用户，邮箱，密码
+![](https://github.com/alanhuang1987/-SSR/blob/master/ge1.png?raw=true)
+2输入邮箱用户，邮箱，密码
 
-4.验证邮箱，打开邮箱点击confirn,验证邮箱
+![](https://github.com/alanhuang1987/-SSR/blob/master/ge2.png?raw=true)
+3.验证邮箱，打开邮箱点击confirn,验证邮箱
 
-5.验证后直接跳转到填写个人信息。添加自己的国外信用卡信息，勾选后下一步，注册完成
+![](https://github.com/alanhuang1987/-SSR/blob/master/ge3.png?raw=true)
+4.验证后直接跳转到填写个人信息。添加自己的国外信用卡信息，勾选后下一步，注册完成
 这个网站可以生成美国地址：https://www.dizhishengcheng.com/
 
+![](https://github.com/alanhuang1987/-SSR/blob/master/ge4.png?raw=true)
+![](https://github.com/alanhuang1987/-SSR/blob/master/ge5.png?raw=true)
 
 
 第二步：购买流程：
 1.主页登录注册的账号
-
 2登录后直接进入个人中心，前面是个人信息，往下拉，能看到账号的套餐信息，第一个是vps搭建服务器（最低月付10美刀/月）个人不是很建议买vps服务，性价比不高，这个不予搬瓦工的vps性价比高。
-再往下拉，是官方的提供的SSR账号（月付）这个官方提供的SSR账号性价比还是优于其他供应商。
+再往下拉，是官方的提供的SSR账号（月付）这个官方提供的SSR账号性价比还是优于其他供应商。  
+![](https://github.com/alanhuang1987/-SSR/blob/master/ge6.png?raw=true)
 
 3选好标准套餐后点击Order New按钮进入下一步（$3.99缺货中）
 
+![](https://github.com/alanhuang1987/-SSR/blob/master/ge7.png?raw=true)
 3.以下是PayPal付款界面，付款过程中，美元会自动转换为人民币。
- 
 
+![](https://github.com/alanhuang1987/-SSR/blob/master/ge8.png?raw=true)
 4.付款成功后，就可以看到ip账号,密码,端口,加密方式。
 
-
+![](https://github.com/alanhuang1987/-SSR/blob/master/ge9.png?raw=true)
 5.接下来就可以根据不同的设备（PC,安卓，ios）安装SSR客户端，输入相应的参数（ip,端口，密码），就可以开始科学冲浪了。
+![](https://github.com/alanhuang1987/-SSR/blob/master/ge11.png?raw=true)
 
 
