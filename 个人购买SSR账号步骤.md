@@ -25,7 +25,7 @@ Linode目前有以下几款套餐供选择，所示价格均为官方原价。�
 
 
 第一步：注册流程：
-1.官方网站：https://www.linode.com
+1.官方网站：https://www.linode.com  
 2.进入官网界面，如下图所示。右上角 login注册
 
 
