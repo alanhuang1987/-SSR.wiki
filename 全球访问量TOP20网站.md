@@ -18,4 +18,4 @@
 17.https://www.naver.com    其他  
 18.http://vk.com  其他  
 19.http://whatsapp.com 通信  
-20.http://google.com.br  知识  
+20.https://avgle.com/ 18禁
