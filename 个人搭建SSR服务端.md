@@ -5,6 +5,7 @@
 2. 在服务器上安装SSR服务端。
 3. 在本地电脑或手机等设备上，安装SSR客户端并与服务端连接，OK。
 下面我们会分步详细介绍，按照下面的步骤，看完你就能享受自己的SSR科学冲浪啦！ 
+![](https://github.com/alanhuang1987/-SSR/blob/master/an1.png?raw=true)
 1. 进入官网后：https://bwh88.net ，会出现下图界面。选择你一个套餐
 ![](https://github.com/alanhuang1987/-SSR/blob/master/da1.jpg?raw=true)
 
